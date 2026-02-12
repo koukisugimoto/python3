@@ -99,7 +99,7 @@ def check_need_restock(inventory: dict) -> dict:
     return need_restock
 
 
-def get_dict_keys(inventory_keys) -> str:
+def get_dict_keys(inventory_keys: object) -> str:
     output = "["
     is_first = True
     for key in inventory_keys:
