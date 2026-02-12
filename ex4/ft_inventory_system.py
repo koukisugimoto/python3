@@ -20,8 +20,7 @@ def stoi(number_str: str) -> int:
         '5': 5, '6': 6, '7': 7, '8': 8, '9': 9
     }
 
-    for i in range(start_index, len(number_str)):
-        char = number_str[i]
+    for char in number_str[start_index:]:
         if char in num_dict:
             total = total * 10
             total = total + num_dict[char]
