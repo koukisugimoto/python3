@@ -107,7 +107,7 @@ def get_dict_keys(inventory_keys) -> str:
             is_first = False
         else:
             output += ", "
-        output += "'" + str(key) + "'"
+        output += "'" + key + "'"
     output += "]"
 
     return output
